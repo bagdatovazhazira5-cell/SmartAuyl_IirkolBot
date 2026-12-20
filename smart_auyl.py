@@ -137,7 +137,7 @@ async def receive_report(message: Message, state: FSMContext, bot: Bot) -> None:
             await bot.send_message(chat_id=ADMIN_ID, text=admin_text, parse_mode="Markdown")
 
         await message.answer(
-            f"✅ Қабылданды! **{category}** жауапты маманға жіберілді.",
+            f"✅ Сәлеметсіз бе! Сіздің өтінішіңіз қабылданды! **{category}** жауапты маманға жіберілді.",
             reply_markup=main_menu,
             parse_mode="Markdown",
         )
